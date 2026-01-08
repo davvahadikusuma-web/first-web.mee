@@ -1,0 +1,110 @@
+body {
+    font-family: 'Noto Serif JP', serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(1deg, #05eaed, #2250d0);
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    backdrop-filter: blur(100%);
+    background-color: rgba(33, 141, 229, 0.8);
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    height: 10,0%;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #2d11b8;
+}
+
+.hero {
+    background: url('p1.jpg') no-repeat center/cover; /* Tambahkan gambar latar anime */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding-top: 80px;
+}
+
+.btn {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #6af0ff;
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.artwork img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.artwork:hover img {
+    transform: scale(1.05); /* Efek zoom seperti museum */
+}
+
+.about, .contact {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.social a {
+    margin: 0 1rem;
+    color: #264653;
+    font-size: 1.5rem;
+}
+
+footer {
+    background: #264653;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
